@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+.venv/
+venv/
+*.tif
+*.tiff
+# Keep model json tracked (or upload separately — see README)
+# models/*.json   <- comment this out if you want to git-track the model
